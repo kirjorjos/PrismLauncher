@@ -6,7 +6,7 @@
       "upstream_sha": "a66abd0d8d49232ca736a26f6b2b6931bc5defca"
     },
     "develop": {
-      "fork_sha": "5341af8262b09711203b689bcef3d2000a326126",
+      "fork_sha": "5b6f0765d26a838bf924c8e7c7c4aeec91eb9ad5",
       "map": {},
       "upstream_sha": "88c670d143435007d1757436d38e393d063bc82b"
     },
@@ -20,45 +20,25 @@
       "map": {},
       "upstream_sha": "e71a662e4792475d032599d6dab2159e6958b821"
     },
-    "getchoo/cleanup-setup-deps": {
-      "fork_sha": "8e104e26c334c86ce752401c602fe530e33e0587",
-      "map": {},
-      "upstream_sha": "8e104e26c334c86ce752401c602fe530e33e0587"
-    },
-    "getchoo/drop-appimage-and-portable": {
-      "fork_sha": "f2850100dab5659fb2b0593d1f9c2ba53888149a",
-      "map": {},
-      "upstream_sha": "f2850100dab5659fb2b0593d1f9c2ba53888149a"
-    },
     "getchoo/dynamic-launcher-portal": {
       "fork_sha": "dfc671b7dabd2188777ba0348683d12e2e49a889",
       "map": {},
       "upstream_sha": "dfc671b7dabd2188777ba0348683d12e2e49a889"
-    },
-    "getchoo/flatpak-return": {
-      "fork_sha": "f090f362e316c09829b5fed8a3c1adac39130c03",
-      "map": {},
-      "upstream_sha": "f090f362e316c09829b5fed8a3c1adac39130c03"
     },
     "getchoo/jumplist": {
       "fork_sha": "90808735c7b8b2ccb41176fad866660b676d1074",
       "map": {},
       "upstream_sha": "90808735c7b8b2ccb41176fad866660b676d1074"
     },
-    "getchoo/qlocale": {
-      "fork_sha": "a3dd220400b2342b95ae9f85b5e2427a64bdb2ef",
+    "getchoo/revert-playtime-cfg": {
+      "fork_sha": "9a76311d9d1ee7ec5eba8faa63e70a803e90d268",
       "map": {},
-      "upstream_sha": "a3dd220400b2342b95ae9f85b5e2427a64bdb2ef"
+      "upstream_sha": "9a76311d9d1ee7ec5eba8faa63e70a803e90d268"
     },
     "getchoo/setup-deps-defaults": {
       "fork_sha": "624985ab68055847ee276414b8b86a751324c09b",
       "map": {},
       "upstream_sha": "624985ab68055847ee276414b8b86a751324c09b"
-    },
-    "getchoo/stebe-theme": {
-      "fork_sha": "b963ba071c868fc0f591d631b96ddfc25fa15334",
-      "map": {},
-      "upstream_sha": "b963ba071c868fc0f591d631b96ddfc25fa15334"
     },
     "release-1.3.x": {
       "fork_sha": "404b9599fd38088aa585b263f8c8eba6d80cc26e",
