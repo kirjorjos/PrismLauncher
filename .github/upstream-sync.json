@@ -5,10 +5,30 @@
       "map": {},
       "upstream_sha": "a66abd0d8d49232ca736a26f6b2b6931bc5defca"
     },
-    "develop": {
-      "fork_sha": "5b6f0765d26a838bf924c8e7c7c4aeec91eb9ad5",
+    "backport-6576-to-release-12.x": {
+      "fork_sha": "9cab8b20f5234eb919a97e3311e55dd871507518",
       "map": {},
-      "upstream_sha": "88c670d143435007d1757436d38e393d063bc82b"
+      "upstream_sha": "9cab8b20f5234eb919a97e3311e55dd871507518"
+    },
+    "backport-6584-to-release-12.x": {
+      "fork_sha": "339cd35927892490f5ef00fc6594a617816e8306",
+      "map": {},
+      "upstream_sha": "339cd35927892490f5ef00fc6594a617816e8306"
+    },
+    "develop": {
+      "fork_sha": "05857b05e39335245dab6458f4b4eff94a9750b4",
+      "map": {
+        "1874de36599367afbaef160ee479bce9de989f3c": "504c3043ba2eda7a937f1c73e593950b1fd58a2b",
+        "2e00aa12006c672289f3c49807298939f8bb20ae": "ee53a2a559b6e2b201c85281cb8f6df5e9e8ccb5",
+        "6a488931961aad8a78419e147eabbb1a240fdb80": "a2be8e60b9b0d531567f3d8321a6c29ca97ef1da",
+        "9732369d125b245d388b0a09eacf7dbf0ef6b800": "05857b05e39335245dab6458f4b4eff94a9750b4",
+        "9a76311d9d1ee7ec5eba8faa63e70a803e90d268": "b5c671321c941ea821c968eba0ea2812c206bbbf",
+        "ba242de70401db4057d44cfe9df4395fb496f611": "e64706ec30bd0f27161d280076e3bcbca3126394",
+        "c03f61ca652edb295723e34d399bf73a7412ac97": "e332b59a41c03f16112093745d684acfb1accaaa",
+        "d858654f543bb865a4273b8ae785bfd1c5b11f24": "c6ef8fa45195b5d98aae83c5057e24acdc7d6b1c",
+        "f7ddaab3a3f5a39bbec9078c8ed8cbc91821553c": "9eb5c29e0c65976e4a69948ea6f4fae8dd1670e0"
+      },
+      "upstream_sha": "9732369d125b245d388b0a09eacf7dbf0ef6b800"
     },
     "getchoo/actions-lock": {
       "fork_sha": "5c0ced185097d0d20951626ca270956479f2fd80",
@@ -16,9 +36,24 @@
       "upstream_sha": "5c0ced185097d0d20951626ca270956479f2fd80"
     },
     "getchoo/auto-update-java": {
-      "fork_sha": "e71a662e4792475d032599d6dab2159e6958b821",
+      "fork_sha": "c1d60d141436ea7da2253d44b901347a31053f09",
+      "map": {
+        "3eed16454fd05051d15e2f4da63f67b234a84d99": "c1d60d141436ea7da2253d44b901347a31053f09",
+        "6a488931961aad8a78419e147eabbb1a240fdb80": "a2be8e60b9b0d531567f3d8321a6c29ca97ef1da",
+        "bb8591a8c5c50344ace85b368952f0ea0d78d63d": "ea6a180167d10cb587fd0e6a80a4262fecce006b",
+        "d858654f543bb865a4273b8ae785bfd1c5b11f24": "c6ef8fa45195b5d98aae83c5057e24acdc7d6b1c"
+      },
+      "upstream_sha": "3eed16454fd05051d15e2f4da63f67b234a84d99"
+    },
+    "getchoo/bye-blocked-prs": {
+      "fork_sha": "56477016ba1cb84d62353ee7816bc3034318ea4e",
       "map": {},
-      "upstream_sha": "e71a662e4792475d032599d6dab2159e6958b821"
+      "upstream_sha": "56477016ba1cb84d62353ee7816bc3034318ea4e"
+    },
+    "getchoo/bye-devcontainer": {
+      "fork_sha": "7b61e5bb83c091ab308b161902c24229b5dd3b5a",
+      "map": {},
+      "upstream_sha": "7b61e5bb83c091ab308b161902c24229b5dd3b5a"
     },
     "getchoo/dynamic-launcher-portal": {
       "fork_sha": "dfc671b7dabd2188777ba0348683d12e2e49a889",
@@ -29,11 +64,6 @@
       "fork_sha": "90808735c7b8b2ccb41176fad866660b676d1074",
       "map": {},
       "upstream_sha": "90808735c7b8b2ccb41176fad866660b676d1074"
-    },
-    "getchoo/revert-playtime-cfg": {
-      "fork_sha": "9a76311d9d1ee7ec5eba8faa63e70a803e90d268",
-      "map": {},
-      "upstream_sha": "9a76311d9d1ee7ec5eba8faa63e70a803e90d268"
     },
     "getchoo/setup-deps-defaults": {
       "fork_sha": "624985ab68055847ee276414b8b86a751324c09b",
@@ -61,9 +91,18 @@
       "upstream_sha": "7d2d3c1ec6fcf8255ebacd02d9f792688575dfb4"
     },
     "release-12.x": {
-      "fork_sha": "97a5341f3bfbfbcebc87e164a5249c7e7c7851b6",
-      "map": {},
-      "upstream_sha": "97a5341f3bfbfbcebc87e164a5249c7e7c7851b6"
+      "fork_sha": "7a180cb80e874e7fb0f0f56fcfa4451acc3c86d7",
+      "map": {
+        "011735d738d365bfa5651fc537f1c4370710e4da": "78b7821744cf77321ca44bfa8bf1c5aef25dc939",
+        "339cd35927892490f5ef00fc6594a617816e8306": "2e8d2b4d36612c4ee6fbe91f3a834c8a6136d15f",
+        "5bb1dd9b89b28fc3eb97472cf9fc00b1c8a0b1f2": "5bb1dd9b89b28fc3eb97472cf9fc00b1c8a0b1f2",
+        "9cab8b20f5234eb919a97e3311e55dd871507518": "65e43905ee2fb517a7cb011b47f20e2336472f01",
+        "9e44e925e7c8b16e2935de3e6878483afef8b032": "7a180cb80e874e7fb0f0f56fcfa4451acc3c86d7",
+        "af4c3b1e60388095af101a56bf1b7c0a800a80fa": "99644a16f27b6d1279bff90ebb0b33f0f4821620",
+        "c8b90a7109372b839efac5c574e07a1ac0c2033c": "c8b90a7109372b839efac5c574e07a1ac0c2033c",
+        "fbbba23cebc96be2b5574fd5218f63724c9ed899": "2e6ae62f8a39832ab4c4999848d4b8d9bb968138"
+      },
+      "upstream_sha": "9e44e925e7c8b16e2935de3e6878483afef8b032"
     },
     "release-5.x": {
       "fork_sha": "790e077ca893a036aa897bd8b3aecc197d216629",
