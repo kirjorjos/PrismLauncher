@@ -16,7 +16,7 @@
       "upstream_sha": "339cd35927892490f5ef00fc6594a617816e8306"
     },
     "develop": {
-      "fork_sha": "05857b05e39335245dab6458f4b4eff94a9750b4",
+      "fork_sha": "34c38b3e5cd200f5daedf45a18d344ca004f747c",
       "map": {
         "1874de36599367afbaef160ee479bce9de989f3c": "504c3043ba2eda7a937f1c73e593950b1fd58a2b",
         "2e00aa12006c672289f3c49807298939f8bb20ae": "ee53a2a559b6e2b201c85281cb8f6df5e9e8ccb5",
@@ -55,15 +55,35 @@
       "map": {},
       "upstream_sha": "7b61e5bb83c091ab308b161902c24229b5dd3b5a"
     },
+    "getchoo/cleanup-setup-deps": {
+      "fork_sha": "d96d8d2f4553b266a35d0c68291d0f2f23eab752",
+      "map": {},
+      "upstream_sha": "d96d8d2f4553b266a35d0c68291d0f2f23eab752"
+    },
+    "getchoo/drop-appimage-and-portable": {
+      "fork_sha": "902e2999f32516236dba3f5902f7e4c7354ae97a",
+      "map": {},
+      "upstream_sha": "902e2999f32516236dba3f5902f7e4c7354ae97a"
+    },
     "getchoo/dynamic-launcher-portal": {
       "fork_sha": "dfc671b7dabd2188777ba0348683d12e2e49a889",
       "map": {},
       "upstream_sha": "dfc671b7dabd2188777ba0348683d12e2e49a889"
     },
+    "getchoo/flatpak-return": {
+      "fork_sha": "249073baf1f90f4383448841deedef21eb8713d9",
+      "map": {},
+      "upstream_sha": "249073baf1f90f4383448841deedef21eb8713d9"
+    },
     "getchoo/jumplist": {
       "fork_sha": "90808735c7b8b2ccb41176fad866660b676d1074",
       "map": {},
       "upstream_sha": "90808735c7b8b2ccb41176fad866660b676d1074"
+    },
+    "getchoo/qlocale": {
+      "fork_sha": "472e26e00b96c7766a7e6b5702b2646a1e906039",
+      "map": {},
+      "upstream_sha": "472e26e00b96c7766a7e6b5702b2646a1e906039"
     },
     "getchoo/setup-deps-defaults": {
       "fork_sha": "624985ab68055847ee276414b8b86a751324c09b",
