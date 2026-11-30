@@ -18,9 +18,12 @@
 
 #include "PackInstallTask.h"
 
+#include <filesystem>
+
 #include <QtConcurrent>
 
 #include "FileSystem.h"
+#include "StringUtils.h"
 #include "minecraft/MinecraftInstance.h"
 #include "minecraft/PackProfile.h"
 #include "modplatform/import_ftb/PackHelpers.h"
@@ -30,8 +33,29 @@ namespace FTBImportAPP {
 
 void PackInstallTask::executeTask()
 {
-    setStatus(tr("Copying files..."));
     setAbortable(false);
+
+    // Point the instance's minecraft/ at the FTB App's own copy instead of copying it.
+    // The FTB App is what updates the pack, so running from its files means an update
+    // shows up here without re-importing the instance.
+    auto source = StringUtils::toStdString(m_pack.path);
+    auto target = StringUtils::toStdString(FS::PathCombine(m_stagingPath, "minecraft"));
+
+    std::error_code err;
+    std::filesystem::create_directory_symlink(source, target, err);
+    if (!err) {
+        setStatus(tr("Linking files..."));
+        progress(2, 2);
+        copySettings();
+        return;
+    }
+
+    // No directory symlinks here (Windows without the privilege, or a filesystem that
+    // refuses them), so fall back to copying and keep the import working.
+    qWarning() << "Could not link" << m_pack.path << "into the instance, copying instead:"
+               << QString::fromStdString(err.message());
+
+    setStatus(tr("Copying files..."));
     progress(1, 2);
 
     m_copyFuture = QtConcurrent::run(QThreadPool::globalInstance(), [this] {
