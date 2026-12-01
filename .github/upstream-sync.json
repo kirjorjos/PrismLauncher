@@ -1,5 +1,15 @@
 {
   "branches": {
+    "auth-check-request-error": {
+      "fork_sha": "98f39745776a66cf648cd7340fc30511c1798a51",
+      "map": {},
+      "upstream_sha": "98f39745776a66cf648cd7340fc30511c1798a51"
+    },
+    "auth-refactor": {
+      "fork_sha": "2a62b111c8bc1e771960853621ad15d0ac71d5b1",
+      "map": {},
+      "upstream_sha": "2a62b111c8bc1e771960853621ad15d0ac71d5b1"
+    },
     "backport-6559-to-release-12.x": {
       "fork_sha": "a66abd0d8d49232ca736a26f6b2b6931bc5defca",
       "map": {},
@@ -16,10 +26,12 @@
       "upstream_sha": "339cd35927892490f5ef00fc6594a617816e8306"
     },
     "develop": {
-      "fork_sha": "34c38b3e5cd200f5daedf45a18d344ca004f747c",
+      "fork_sha": "15743ddb9f7086dcdfea26a0a29499d2e15a7a23",
       "map": {
         "1874de36599367afbaef160ee479bce9de989f3c": "504c3043ba2eda7a937f1c73e593950b1fd58a2b",
         "2e00aa12006c672289f3c49807298939f8bb20ae": "ee53a2a559b6e2b201c85281cb8f6df5e9e8ccb5",
+        "5c0ced185097d0d20951626ca270956479f2fd80": "47448e021981a92a0b2061488a1e4cb35985daf6",
+        "5c7ad67daa624687dc9a2e798f498af0082216fb": "15743ddb9f7086dcdfea26a0a29499d2e15a7a23",
         "6a488931961aad8a78419e147eabbb1a240fdb80": "a2be8e60b9b0d531567f3d8321a6c29ca97ef1da",
         "9732369d125b245d388b0a09eacf7dbf0ef6b800": "05857b05e39335245dab6458f4b4eff94a9750b4",
         "9a76311d9d1ee7ec5eba8faa63e70a803e90d268": "b5c671321c941ea821c968eba0ea2812c206bbbf",
@@ -28,12 +40,7 @@
         "d858654f543bb865a4273b8ae785bfd1c5b11f24": "c6ef8fa45195b5d98aae83c5057e24acdc7d6b1c",
         "f7ddaab3a3f5a39bbec9078c8ed8cbc91821553c": "9eb5c29e0c65976e4a69948ea6f4fae8dd1670e0"
       },
-      "upstream_sha": "9732369d125b245d388b0a09eacf7dbf0ef6b800"
-    },
-    "getchoo/actions-lock": {
-      "fork_sha": "5c0ced185097d0d20951626ca270956479f2fd80",
-      "map": {},
-      "upstream_sha": "5c0ced185097d0d20951626ca270956479f2fd80"
+      "upstream_sha": "5c7ad67daa624687dc9a2e798f498af0082216fb"
     },
     "getchoo/auto-update-java": {
       "fork_sha": "c1d60d141436ea7da2253d44b901347a31053f09",
@@ -79,6 +86,11 @@
       "fork_sha": "90808735c7b8b2ccb41176fad866660b676d1074",
       "map": {},
       "upstream_sha": "90808735c7b8b2ccb41176fad866660b676d1074"
+    },
+    "getchoo/msys2-deps": {
+      "fork_sha": "ad36892ebd605bd990f56ebbc62aa7a15af28499",
+      "map": {},
+      "upstream_sha": "ad36892ebd605bd990f56ebbc62aa7a15af28499"
     },
     "getchoo/qlocale": {
       "fork_sha": "472e26e00b96c7766a7e6b5702b2646a1e906039",
@@ -155,7 +167,11 @@
       "upstream_sha": "d7fad4bd04a9f6d4fa149ff0b3aa526f1524cd56"
     }
   },
-  "seen_tags": [],
-  "tags": {},
+  "seen_tags": [
+    "12.0.0"
+  ],
+  "tags": {
+    "12.0.0": "7a180cb80e874e7fb0f0f56fcfa4451acc3c86d7"
+  },
   "upstream": "PrismLauncher/PrismLauncher"
 }
