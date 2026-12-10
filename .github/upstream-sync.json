@@ -7,26 +7,6 @@
       },
       "upstream_sha": "65984bb1733b325393b4c9d7c92d27e274798f59"
     },
-    "backport-6620-to-release-12.x": {
-      "fork_sha": "19d924024ee0ebb1f028c1ad10ee6065b429bebd",
-      "map": {},
-      "upstream_sha": "19d924024ee0ebb1f028c1ad10ee6065b429bebd"
-    },
-    "backport-6641-to-release-12.x": {
-      "fork_sha": "ec2dab511888e9ab1264a42f3f1ee5b26e33da56",
-      "map": {},
-      "upstream_sha": "ec2dab511888e9ab1264a42f3f1ee5b26e33da56"
-    },
-    "getchoo/auto-update-java": {
-      "fork_sha": "c1d60d141436ea7da2253d44b901347a31053f09",
-      "map": {
-        "3eed16454fd05051d15e2f4da63f67b234a84d99": "c1d60d141436ea7da2253d44b901347a31053f09",
-        "6a488931961aad8a78419e147eabbb1a240fdb80": "a2be8e60b9b0d531567f3d8321a6c29ca97ef1da",
-        "bb8591a8c5c50344ace85b368952f0ea0d78d63d": "ea6a180167d10cb587fd0e6a80a4262fecce006b",
-        "d858654f543bb865a4273b8ae785bfd1c5b11f24": "c6ef8fa45195b5d98aae83c5057e24acdc7d6b1c"
-      },
-      "upstream_sha": "3eed16454fd05051d15e2f4da63f67b234a84d99"
-    },
     "getchoo/bye-blocked-prs": {
       "fork_sha": "56477016ba1cb84d62353ee7816bc3034318ea4e",
       "map": {},
@@ -56,11 +36,6 @@
       "fork_sha": "90808735c7b8b2ccb41176fad866660b676d1074",
       "map": {},
       "upstream_sha": "90808735c7b8b2ccb41176fad866660b676d1074"
-    },
-    "getchoo/qlocale": {
-      "fork_sha": "472e26e00b96c7766a7e6b5702b2646a1e906039",
-      "map": {},
-      "upstream_sha": "472e26e00b96c7766a7e6b5702b2646a1e906039"
     },
     "getchoo/setup-deps-defaults": {
       "fork_sha": "624985ab68055847ee276414b8b86a751324c09b",
