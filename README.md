@@ -7,9 +7,19 @@
 </p>
 
 <p align="center">
-  Prism Launcher is a custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once.<br />
+  <b>This is a fork of Prism Launcher.</b><br />
+  <br />Prism Launcher is a custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once.<br />
   <br />This is a <b>fork</b> of the MultiMC Launcher and is <b>not</b> endorsed by it.
 </p>
+
+<details>
+<summary><b>Changes from upstream</b></summary>
+
+| Change | What it does | Affected files | Commit |
+| --- | --- | --- | --- |
+| Link FTB App imports instead of copying them | Importing an FTB App pack symlinks the instance's `minecraft/` folder to the FTB App's own pack directory, so pack updates made by the FTB App show up in the instance without re-importing it. Falls back to copying the folder when directory symlinks are unavailable, such as Windows without the symlink privilege or a filesystem without symlink support. | `launcher/modplatform/import_ftb/PackInstallTask.cpp` | [`04588de17`](/commit/04588de1713c5e90c5b1f93d284f2ee63e6498e5) |
+
+</details>
 
 ## Installation
 
