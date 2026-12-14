@@ -79,6 +79,10 @@ class MinecraftInstance : public BaseInstance {
     QString texturePacksDir() const;
     QString shaderPacksDir() const;
     QString modsRoot() const override;
+    /// Root of the shared, launcher-wide mods folder: <data dir>/mods
+    QString globalModsRoot() const;
+    /// <globalModsRoot>/<mc-version>/<loader> directories this instance reads, in precedence order.
+    QStringList globalModsDirs() const;
     QString coreModsDir() const;
     QString nilModsDir() const;
     QString dataPacksDir();

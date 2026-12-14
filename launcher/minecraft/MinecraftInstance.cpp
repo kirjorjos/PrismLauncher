@@ -64,6 +64,7 @@
 #include "minecraft/launch/ExtractNatives.h"
 #include "minecraft/launch/LauncherPartLaunch.h"
 #include "minecraft/launch/ModMinecraftJar.h"
+#include "minecraft/launch/PrepareGlobalMods.h"
 #include "minecraft/launch/PrintInstanceInfo.h"
 #include "minecraft/launch/ReconstructAssets.h"
 #include "minecraft/launch/ScanModFolders.h"
@@ -270,6 +271,9 @@ void MinecraftInstance::loadSpecificSettings()
     auto dataPacksEnabled = m_settings->registerSetting("GlobalDataPacksEnabled", false);
     auto dataPacksPath = m_settings->registerSetting("GlobalDataPacksPath", "");
 
+    // Remembered per-instance choices for conflicts between instance mods and global mods.
+    m_settings->registerSetting("GlobalModsChoices", "");
+
     connect(dataPacksEnabled.get(), &Setting::SettingChanged, this, [this] { m_data_pack_list.reset(); });
     connect(dataPacksPath.get(), &Setting::SettingChanged, this, [this] { m_data_pack_list.reset(); });
 
@@ -413,6 +417,51 @@ QString MinecraftInstance::jarModsDir() const
 QString MinecraftInstance::modsRoot() const
 {
     return FS::PathCombine(gameRoot(), "mods");
+}
+
+QString MinecraftInstance::globalModsRoot() const
+{
+    if (APPLICATION == nullptr) {
+        return {};
+    }
+    return FS::PathCombine(APPLICATION->dataRoot(), "mods");
+}
+
+QStringList MinecraftInstance::globalModsDirs() const
+{
+    const auto root = globalModsRoot();
+    if (root.isEmpty() || !m_components) {
+        return {};
+    }
+
+    const auto mcVersion = m_components->getComponentVersion("net.minecraft");
+    if (mcVersion.isEmpty()) {
+        return {};
+    }
+
+    const auto loaders = m_components->getModLoaders();
+    if (!loaders.has_value() || loaders.value() == 0) {
+        return {};
+    }
+
+    QStringList loaderDirs;
+    if (loaders->testAnyFlags(ModPlatform::Quilt)) {
+        loaderDirs << QStringLiteral("quilt") << QStringLiteral("fabric");
+    } else if (loaders->testAnyFlags(ModPlatform::Fabric)) {
+        loaderDirs << QStringLiteral("fabric");
+    }
+    if (loaders->testAnyFlags(ModPlatform::Forge)) {
+        loaderDirs << QStringLiteral("forge");
+    }
+    if (loaders->testAnyFlags(ModPlatform::NeoForge)) {
+        loaderDirs << QStringLiteral("neoforge");
+    }
+
+    QStringList dirs;
+    for (const auto& loaderDir : loaderDirs) {
+        dirs << FS::PathCombine(root, mcVersion, loaderDir);
+    }
+    return dirs;
 }
 
 QString MinecraftInstance::coreModsDir() const
@@ -1226,6 +1275,11 @@ LaunchTask* MinecraftInstance::createLaunchTask(AuthSessionPtr session, Minecraf
     // Scan mods folders for mods
     {
         process->appendStep(makeShared<ScanModFolders>(pptr));
+    }
+
+    // Add the launcher-wide mods for this Minecraft version and loader
+    {
+        process->appendStep(makeShared<PrepareGlobalMods>(pptr, this));
     }
 
     // make sure we have enough RAM, warn the user if we don't

@@ -184,6 +184,8 @@ class Application : public QApplication {
 
     InstanceWindow* showInstanceWindow(MinecraftInstance* instance, const QString& page = QString());
     MainWindow* showMainWindow(bool minimized = false);
+    /// The main window, or nullptr when running headless (for example `--launch` without `--show-window`).
+    MainWindow* mainWindow() const { return m_mainWindow; }
     ViewLogWindow* showLogWindow();
 
     void updateIsRunning(bool running);
