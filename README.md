@@ -18,6 +18,7 @@
 | Change | What it does | Affected files | Commit |
 | --- | --- | --- | --- |
 | Link FTB App imports instead of copying them | Importing an FTB App pack symlinks the instance's `minecraft/` folder to the FTB App's own pack directory, so pack updates made by the FTB App show up in the instance without re-importing it. Falls back to copying the folder when directory symlinks are unavailable, such as Windows without the symlink privilege or a filesystem without symlink support. | `launcher/modplatform/import_ftb/PackInstallTask.cpp` | [`04588de17`](/commit/04588de1713c5e90c5b1f93d284f2ee63e6498e5) |
+| Global mods folder shared across instances | Jars under `<data dir>/mods/<mc-version>/<loader>/` (`fabric`, `forge`, `quilt`, `neoforge`; Quilt instances also read `fabric/`) are symlinked into an instance's mods folder for the duration of a launch and cleaned up afterwards. When the same mod ID exists in the instance, the global jar wins if its version is equal or newer; a strictly newer instance jar triggers a popup to choose (with remember/apply-to-all, and a global-wins fallback on headless launches). A journal recovers links and `.disabled` renames if the launcher is killed mid-launch. | `launcher/minecraft/mod/GlobalMods.{h,cpp}`, `launcher/minecraft/launch/PrepareGlobalMods.{h,cpp}`, `launcher/minecraft/MinecraftInstance.{h,cpp}`, `tests/GlobalMods_test.cpp` | [`863044ce8`](/commit/863044ce8b6e10f6eb04f22342ee97128d9005de) |
 
 </details>
 
